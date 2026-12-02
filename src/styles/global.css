@@ -1,13 +1,24 @@
 @import "tailwindcss";
 
+/* Card backgrounds */
+
 .lightBg {
     background-color: white;
     box-shadow: rgba(0,0,0,0.08) 1px 3px 4px;
 }
 
+.grayBg {
+    background-color: #e2e2e2;
+    box-shadow: rgba(0,0,0,0.08) 1px 3px 4px;
+}
+
+/* Text effects */
+
 .textShadow {
     text-shadow: rgba(0,0,0,0.2) 2px 2px 4px;
 }
+
+/* Link styles */
 
 .linkHover {
     transition: 0.5s all;
@@ -18,6 +29,28 @@
     text-shadow: rgba(0,0,0,0.5) 1px 1px 2px;
     transform: translateY(-2px) scale(1.1);
 }
+
+.inlineLinkHover {
+    transition: 0.5s all;
+    display: inline-block;
+}
+
+.inlineLinkHover:hover {
+    text-shadow: rgba(0,0,0,0.5) 1px 1px 2px;
+    transform: translateY(-1px) scale(1.05);
+}
+
+.linkMoveHover {
+    transition: 0.5s all;
+    display: block;
+}
+
+.linkMoveHover:hover {
+    text-shadow: rgba(0,0,0,0.5) 1px 1px 2px;
+    transform: translateY(-1px);
+}
+
+/* Button styles */
 
 .button {
     background: var(--color-fuchsia-700);
