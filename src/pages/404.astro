@@ -1,0 +1,27 @@
+---
+import BackBtn from "../components/BackBtn.astro";
+import Base from "../layouts/Base.astro";
+
+---
+
+<!doctype html>
+<html>
+    <head>
+
+    </head>
+
+    <Base>
+        <!-- Trying to set a margin here with tailwind will not work for some reason, I apologise for the inline styling -->
+        <div class="flex min-h-screen items-center justify-center mb-5">
+            <div class="text-center">
+                <h2 class="text-2xl">The page you are looking for could not be found.</h2>
+                <p>Please return to the main page and try again.</p>
+                <div class="mt-5 m-auto w-20">
+                    <BackBtn name="Back" url="/"/>
+                </div>
+            </div>
+        </div>
+        
+    </Base>
+
+</html>

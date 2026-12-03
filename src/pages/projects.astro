@@ -1,19 +1,76 @@
 ---
+    import BackBtn from "../components/BackBtn.astro";
+    import StaticButton from "../components/ui/StaticButton.astro";
+    import LinkButton from "../components/ui/LinkButton.astro";
     import Base from "../layouts/Base.astro";
+    import { Icon } from 'astro-icon/components';
 ---
 
 <!doctype html>
 <html>
     <head>
-
+        <style>
+            ul > li {
+                margin-left:1rem;
+            }
+            
+            ul > ul > li {
+                margin-left: 2rem;
+            }
+        </style>
     </head>
 
     <Base>
-        <div class="w-[50%] border-2 border-mauve-500 m-auto h-[50%] rounded-lg bg-mauve-300 p-4">
-            <img src="placeholder" class="w-[40%]">
-            <h2 class="text-3xl">BossFrame</h2>
-            <p class="text-xl">A customizable boss framework for Minecraft Paper 1.21.1</p>
-            <p>Bosses are defined in a YAML config, or built in-game through an inventory GUI, with multiple phases, abilities, passive effects, loot drops and transitions. I am currently adding more abilities, effects and tests before a public release.</p>
+        <div class="p-8">
+            <BackBtn name="Back" url="/"/>
+            
+            <div class="lightBg w-[60%] p-6 border-2 m-auto h-[50%] rounded-lg">
+                <h2 class="text-3xl">BossFrame</h2>
+                <p class="text-xl inline">A configurable boss framework for Minecraft Paper 1.21.1</p>
+                <ul class="mb-2">
+                    <StaticButton text="Java"/>
+                    <StaticButton text="Paper API"/>
+                    <StaticButton text="YML"/>
+                </ul>
+
+                <LinkButton text="GitHub" link="https://github.com/AlexDaly7/BossFrame">
+                    <Icon name="simple-icons:github" class="mr-1"/>
+                </LinkButton>
+                <LinkButton text="Demo Video" link="https://www.youtube.com/watch?v=KDem720LTxQ">
+                    <Icon name="simple-icons:youtube" class="mr-1"/>
+                </LinkButton>
+                <div class="flex justify-between">
+                    <div class="w-[50%] p-1">
+                        <img src="/assets/projects/BossFrame.png" class="border-6 border-black rounded-md">
+                        <h2 class="text-lg">About</h2>
+                        <p>I created BossFrame because I have tried other plugins to add bosses and found they had too many extra features and were hard to learn.</p>
+                        <p>BossFrame only adds bosses and their accompanying features as well as an in-game inventory GUI editor for creating / editing them.</p>
+                        <br>
+                        <p>Bosses are defined in a YAML config (as pictured to the right), or managed through the GUI.</p>
+                        
+                    </div>
+                    <div class="w-[50%] p-1">
+                        <img src="/assets/projects/BossFrame.png" class="border-6 border-black rounded-md">
+                        <h2 class="text-lg">Currently Available Features</h2>
+                        <p>Bosses currently support:</p>
+                        <ul class="list-disc">
+                            <li>Phases, which each have their own:</li>
+                            <ul class="list-disc">
+                                <li>Abilities</li>
+                                <li>Transitions</li>
+                                <li>Passive Effects</li>
+                                <li>Particles</li>
+                            </ul>
+                            <li>Health</li>
+                            <li>Name</li>
+                            <li>Attributes</li>
+                            <li>Drops</li>
+                        </ul>
+                    </div>
+                </div>
+                
+            </div>
         </div>
+        
     </Base>
 </html>

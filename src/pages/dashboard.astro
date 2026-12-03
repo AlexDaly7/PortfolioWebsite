@@ -2,6 +2,11 @@
     import Base from "../layouts/Base.astro";
     import HackerTop from "../components/dashboard/HackerTop.astro";
     import WeatherHeader from "../components/dashboard/WeatherHeader.astro";
+
+    const quickLinks = [
+        {link: "https://linkedin.com", name: "LinkedIn"},
+        {link: "https://github/com", name: "GitHub"},
+    ]
 ---
 
 <!doctype html>
@@ -17,12 +22,13 @@
         <div class="w-[40%] m-auto">
             <WeatherHeader/>
         </div>
-        <div class="w-[85%] h-[20%] m-auto mt-3 bg-mauve-400 p-4">
+        <div class="w-[85%] h-[20%] m-auto mt-3 lightBg p-4">
             <HackerTop/>
             <div>
-                <h2>Quick Links</h2>
-                <a href="https://www.linkedin.com">LinkedIn</a>
-                <a href="https://www.github.com">GitHub</a>
+                <h2 class="text-xl">Quick Links</h2>
+                {quickLinks.map((link) => (
+                    <a href={link.link} class="linkMoveHover">{link.name}</a>
+                ))}
             </div>
         </div>
     </Base>

@@ -1,5 +1,6 @@
 ---
-    import Base from "../layouts/Base.astro";
+import BackBtn from "../components/BackBtn.astro";
+import Base from "../layouts/Base.astro";
 ---
 
 <!doctype html>
@@ -9,6 +10,26 @@
     </head>
 
     <Base>
-        
+        <div class="w-full ml-10 mt-5">
+            <BackBtn name="Back" url="/"/>
+        </div>
+        <div class="p-10 flex justify-between">
+            
+            <div class="w-[40%] p-3">
+                <div class="lightBg relative p-10">
+                    <img src="/assets/wall.gif" class="absolute right-4 top-6">
+                    <h3 class="text-xl mb-3 text-center">Hi! My name is Alex!</h3>
+                    <p>Welcome to my website.</p>
+                    <p>This website is quite barebones at the moment but I will be adding a lot more to it soon!</p>
+                    <p>I would like to document projects that I create with my blogs and review books!</p>
+                </div>
+            </div>
+            <div class="w-[40%] p-3">
+                <div class="lightBg">
+                    <p></p>
+                </div>
+            </div>
+            
+        </div>
     </Base>
 </html>
