@@ -1,0 +1,11 @@
+---
+const { text, url } = Astro.props;
+---
+
+<a href={ url } class="inline-flex items-center bg-zinc-200 w-fit py-1 px-2.5 mr-2
+    border-2 border-zinc-600 rounded-md text-zinc-700 
+    transition-all duration-300 delay-50 hover:scale-[108%]">
+    <slot/>
+
+    { text }
+</a>
