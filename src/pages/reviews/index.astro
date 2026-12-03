@@ -1,5 +1,6 @@
 ---
-    import Base from "../../layouts/Base.astro";
+    import BackBtn from "../../components/BackBtn.astro";
+import Base from "../../layouts/Base.astro";
 ---
 
 <!doctype html>
@@ -9,6 +10,12 @@
     </head>
 
     <Base>
-        
+        <div class="p-8">
+            <BackBtn name="Back" url="/"/>
+
+            <div class="lightBg p-4 w-50 ml-20 mt-5">
+                This page is currently under construction, please come back soon!
+            </div>
+        </div>
     </Base>
 </html>
