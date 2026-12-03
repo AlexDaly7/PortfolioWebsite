@@ -22,7 +22,7 @@
     const results = await fetch("https://hacker-news.firebaseio.com/v0/topstories.json")
         .then(response => response.json())
 
-    const posts = new Array<post>();
+    const posts = new Array();
 
     for(let i=0;i<5;i++) {
         const post = await fetch("https://hacker-news.firebaseio.com/v0/item/"+results[i]+".json")
